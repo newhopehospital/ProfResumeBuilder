@@ -1,0 +1,25 @@
+# IDE
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Build
+target/
+out/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Maven
+.m2/
